@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+raw/
+runs/
+merged/
+smoke-out/
+tiny-qwen2/
+*.gguf
+results-*.json
